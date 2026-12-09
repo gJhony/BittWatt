@@ -30,14 +30,30 @@ GridSense captura, centraliza y visualiza el consumo eléctrico con alta frecuen
 | # | Sección | Qué encontrarás |
 | :-: | :--- | :--- |
 | 1 | [🎯 Problemática y Propuesta de Valor](#problematica) | El problema energético institucional y cómo lo resuelve GridSense. |
-| 2 | [🏗️ Arquitectura del Sistema](#arquitectura) | Capas Edge/IoT, comunicación, backend, analítica y persistencia · [Flujo de datos](#flujo-de-datos). |
+| 2 | [🏗️ Arquitectura del Sistema](#arquitectura) | Capas Edge/IoT, comunicación, backend, analítica y persistencia. |
+| 2.1 | ↳ [🔄 Flujo de Datos](#flujo-de-datos) | Recorrido de la telemetría desde el sensor hasta el dashboard. |
 | 3 | [✨ Características Principales](#caracteristicas) | Monitoreo granular, indicadores ejecutivos, alertas y simulación. |
 | 4 | [📁 Estructura del Repositorio](#estructura) | Organización real de carpetas y archivos del proyecto. |
-| 5 | [🗄️ Modelo de Base de Datos](#base-de-datos) | Esquema `bitwatt_db` en MySQL 8.0 · [24 tablas](#tablas). |
-| 6 | [🎨 Prototipo UI/UX](#prototipo) | Mockups y pantallas del dashboard en Figma. |
-| 7 | [🚀 Instalación y Despliegue](#instalacion) | [Requisitos](#requisitos) y [pasos de arranque](#pasos). |
-| 8 | [🌱 Alineación con los ODS](#ods) | Vínculo con los Objetivos de Desarrollo Sostenible 7 y 11. |
-| 9 | [👥 Equipo de Desarrollo](#equipo) | Integrantes, roles y [organigrama](#organigrama). |
+| 5 | [🗄️ Modelo de Base de Datos (`bitwatt_db`)](#base-de-datos) | Esquema relacional en MySQL 8.0 y sus bloques. |
+| 5.1 | ↳ [📊 Las 24 tablas del esquema](#tablas) | Listado completo de tablas agrupadas por función. |
+| 6 | [🎨 Prototipo UI/UX](#prototipo) | Pantallas del dashboard diseñadas en Figma. |
+| 7 | [🚀 Instalación y Despliegue](#instalacion) | Puesta en marcha del proyecto paso a paso. |
+| 7.1 | ↳ [🧰 Requisitos](#requisitos) | Versiones y herramientas necesarias. |
+| 7.2 | ↳ [⚙️ Pasos](#pasos) | Clonado, base de datos, frontend y hardware IoT. |
+| 8 | [🌱 Alineación con Sustentabilidad (ODS)](#ods) | Vínculo con los Objetivos de Desarrollo Sostenible 7 y 11. |
+| 9 | [👥 Equipo de Desarrollo](#equipo) | Integrantes, matrículas y roles del proyecto. |
+| 9.1 | ↳ [🧭 Organigrama](#organigrama) | Estructura del equipo representada en Mermaid. |
+
+### 🔗 Accesos directos al repositorio
+
+| Recurso | Enlace |
+| :--- | :--- |
+| 🗄️ Esquema SQL vigente | [`database/bitwatt_db_1711.sql`](./database/bitwatt_db_1711.sql) |
+| 🗂️ Todos los scripts de base de datos | [`database/`](./database/) |
+| 💻 Aplicación frontend (React + Vite) | [`frontend/`](./frontend/) |
+| ⚙️ Backend Node.js | [`backend/`](./backend/) |
+| 🎨 Diseño UI/UX en Figma | [`assets/figma/`](./assets/figma/) |
+| 🖼️ Logo del proyecto | [`assets/logo.png`](./assets/logo.png) |
 
 <p align="right"><a href="#inicio">⬆ Volver al inicio</a></p>
 
