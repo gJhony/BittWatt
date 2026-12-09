@@ -36,7 +36,11 @@ GridSense captura, centraliza y visualiza el consumo eléctrico con alta frecuen
 | 4 | [📁 Estructura del Repositorio](#estructura) | Organización real de carpetas y archivos del proyecto. |
 | 5 | [🗄️ Modelo de Base de Datos (`bitwatt_db`)](#base-de-datos) | Esquema relacional en MySQL 8.0 y sus bloques. |
 | 5.1 | ↳ [📊 Las 24 tablas del esquema](#tablas) | Listado completo de tablas agrupadas por función. |
-| 6 | [🎨 Prototipo UI/UX](#prototipo) | Pantallas del dashboard diseñadas en Figma. |
+| 6 | [🎨 Prototipo UI/UX](#prototipo) | Diseño en Figma y sus cuatro apartados. |
+| 6.1 | ↳ [🧩 Mockups](#mockups) | Identidad visual y pantallas base. |
+| 6.2 | ↳ [🖥️ Prototipo web](#prototipo-web) | Pantallas finales del dashboard. |
+| 6.3 | ↳ [✏️ Bocetos (sketch)](#sketch) | Bocetos iniciales a mano. |
+| 6.4 | ↳ [📐 Wireframes](#wireframes) | Estructura de baja fidelidad. |
 | 7 | [🚀 Instalación y Despliegue](#instalacion) | Puesta en marcha del proyecto paso a paso. |
 | 7.1 | ↳ [🧰 Requisitos](#requisitos) | Versiones y herramientas necesarias. |
 | 7.2 | ↳ [⚙️ Pasos](#pasos) | Clonado, base de datos, frontend y hardware IoT. |
@@ -52,7 +56,10 @@ GridSense captura, centraliza y visualiza el consumo eléctrico con alta frecuen
 | 🗂️ Todos los scripts de base de datos | [`database/`](./database/) |
 | 💻 Aplicación frontend (React + Vite) | [`frontend/`](./frontend/) |
 | ⚙️ Backend Node.js | [`backend/`](./backend/) |
-| 🎨 Diseño UI/UX en Figma | [`assets/figma/`](./assets/figma/) |
+| 🧩 Mockups | [`assets/figma/mockups/`](./assets/figma/mockups/) |
+| 🖥️ Prototipo web | [`assets/figma/Prototipo-web/`](./assets/figma/Prototipo-web/) |
+| ✏️ Bocetos | [`assets/figma/sketch/`](./assets/figma/sketch/) |
+| 📐 Wireframes | [`assets/figma/wireframes/`](./assets/figma/wireframes/) |
 | 🖼️ Logo del proyecto | [`assets/logo.png`](./assets/logo.png) |
 
 <p align="right"><a href="#inicio">⬆ Volver al inicio</a></p>
@@ -186,13 +193,68 @@ El esquema relacional en **MySQL 8.0** está en [`database/bitwatt_db_1711.sql`]
 
 ## 🎨 Prototipo UI/UX
 
-El diseño de la interfaz se construyó en **Figma** y se encuentra versionado en [`assets/figma/`](./assets/figma/). Incluye paleta de colores, tipografía, iconografía, wireframes y las pantallas finales del dashboard:
+El diseño de la interfaz se construyó en **Figma** y está organizado en cuatro apartados dentro de [`assets/figma/`](./assets/figma/): identidad visual y pantallas base, prototipo web, bocetos a mano y wireframes de baja fidelidad.
+
+| Apartado | Carpeta | Contenido |
+| :--- | :--- | :--- |
+| 🧩 **Mockups** | [`mockups/`](./assets/figma/mockups/) | 14 piezas: paleta, tipografía, iconografía, imagotipo y pantallas base. |
+| 🖥️ **Prototipo web** | [`Prototipo-web/`](./assets/figma/Prototipo-web/) | 10 pantallas finales del dashboard. |
+| ✏️ **Bocetos** | [`sketch/`](./assets/figma/sketch/) | 6 bocetos iniciales dibujados a mano. |
+| 📐 **Wireframes** | [`wireframes/`](./assets/figma/wireframes/) | 6 wireframes de baja fidelidad. |
+
+<a id="mockups"></a>
+
+### 🧩 Mockups
+
+Identidad visual del sistema (paleta, tipografía, iconografía e imagotipo):
+
+| Paleta de colores | Tipografía |
+| :---: | :---: |
+| <img src="./assets/figma/mockups/paletadecolores.png" alt="Paleta de colores" width="100%" /> | <img src="./assets/figma/mockups/tipografia.png" alt="Tipografía" width="100%" /> |
+| **Iconografía** | **Imagotipo e isotipo** |
+| <img src="./assets/figma/mockups/iconografia.png" alt="Iconografía" width="100%" /> | <img src="./assets/figma/mockups/imagotipo_e_isotipo.png" alt="Imagotipo e isotipo" width="100%" /> |
+
+**Pantallas base (10):** [Inicio de sesión](./assets/figma/mockups/login.png) · [Registro](./assets/figma/mockups/registro.png) · [Resumen](./assets/figma/mockups/resumen.png) · [Histórico](./assets/figma/mockups/historico.png) · [Histórico por hora](./assets/figma/mockups/HistoricoHora.png) · [Histórico por semana](./assets/figma/mockups/HistoricoSemana.png) · [Histórico por mes](./assets/figma/mockups/HistoricoMes.png) · [Alertas](./assets/figma/mockups/alertas.png) · [Configuración](./assets/figma/mockups/configuracion.png) · [Tarjeta KPI](./assets/figma/mockups/tarjetakpi.png)
+
+<a id="prototipo-web"></a>
+
+### 🖥️ Prototipo web
+
+Pantallas finales del dashboard navegable:
 
 | Inicio de sesión | Resumen ejecutivo |
 | :---: | :---: |
 | <img src="./assets/figma/Prototipo-web/login.png" alt="Pantalla de inicio de sesión" width="100%" /> | <img src="./assets/figma/Prototipo-web/resumen.png" alt="Pantalla de resumen ejecutivo" width="100%" /> |
 | **Histórico de consumo** | **Alertas y anomalías** |
 | <img src="./assets/figma/Prototipo-web/historico.png" alt="Pantalla de histórico de consumo" width="100%" /> | <img src="./assets/figma/Prototipo-web/alertas.png" alt="Pantalla de alertas y anomalías" width="100%" /> |
+
+**Pantallas adicionales (6):** [Registro](./assets/figma/Prototipo-web/registro.png) · [Configuración](./assets/figma/Prototipo-web/configuracion.png) · [Menú lateral](./assets/figma/Prototipo-web/menu-lateral.png) · [Histórico por hora](./assets/figma/Prototipo-web/historico-hora.png) · [Histórico por semana](./assets/figma/Prototipo-web/historico-semana.png) · [Histórico por mes](./assets/figma/Prototipo-web/historico-mes.png)
+
+<a id="sketch"></a>
+
+### ✏️ Bocetos (sketch)
+
+Primeras ideas y exploración de la interfaz dibujadas a mano:
+
+| Boceto 1 | Boceto 2 | Boceto 3 |
+| :---: | :---: | :---: |
+| <img src="./assets/figma/sketch/sketch1.png" alt="Boceto 1" width="100%" /> | <img src="./assets/figma/sketch/sketch2.png" alt="Boceto 2" width="100%" /> | <img src="./assets/figma/sketch/sketch3.png" alt="Boceto 3" width="100%" /> |
+| **Boceto 1** | **Boceto 2** | **Boceto 3** |
+| <img src="./assets/figma/sketch/sketch4.png" alt="Boceto 4" width="100%" /> | <img src="./assets/figma/sketch/sketch5.png" alt="Boceto 5" width="100%" /> | <img src="./assets/figma/sketch/sketch6.png" alt="Boceto 6" width="100%" /> |
+| **Boceto 4** | **Boceto 5** | **Boceto 6** |
+
+<a id="wireframes"></a>
+
+### 📐 Wireframes
+
+Estructura y jerarquía de baja fidelidad antes del diseño final:
+
+| Wireframe 1 | Wireframe 2 | Wireframe 3 |
+| :---: | :---: | :---: |
+| <img src="./assets/figma/wireframes/wireframe1.png" alt="Wireframe 1" width="100%" /> | <img src="./assets/figma/wireframes/wireframe2.png" alt="Wireframe 2" width="100%" /> | <img src="./assets/figma/wireframes/wireframe3.png" alt="Wireframe 3" width="100%" /> |
+| **Wireframe 1** | **Wireframe 2** | **Wireframe 3** |
+| <img src="./assets/figma/wireframes/wireframe4.png" alt="Wireframe 4" width="100%" /> | <img src="./assets/figma/wireframes/wireframe5.png" alt="Wireframe 5" width="100%" /> | <img src="./assets/figma/wireframes/wireframe6.png" alt="Wireframe 6" width="100%" /> |
+| **Wireframe 4** | **Wireframe 5** | **Wireframe 6** |
 
 <p align="right"><a href="#inicio">⬆ Volver al inicio</a></p>
 
