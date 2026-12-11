@@ -1,0 +1,22 @@
+{
+  "name": "bitwatt-backend",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch src/server.js",
+    "start": "node src/server.js",
+    "seed": "node scripts/seed_passwords.mjs",
+    "monitor": "node tools/monitor.mjs",
+    "monitor:watch": "node tools/monitor.mjs --vigilar 30",
+    "monitor:reporte": "node tools/monitor.mjs --reporte",
+    "pentest": "node tests/pentest.mjs",
+    "revision": "node tests/revision_codigo.mjs"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "mysql2": "^3.12.0"
+  }
+}

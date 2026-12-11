@@ -1,0 +1,78 @@
+2026-12-11T08:04:50.050Z | LOGIN_FALLIDO | email=ricardo.bobadilla@bitwatt.mx | ip=127.0.0.1 | intento 1/5; contraseña incorrecta
+2026-12-11T08:04:50.166Z | LOGIN_OK | email=ricardo.bobadilla@bitwatt.mx | ip=127.0.0.1 | inicio de sesión correcto
+2026-12-11T08:04:50.448Z | LOGOUT | email=ricardo.bobadilla@bitwatt.mx | ip=127.0.0.1 | cierre de sesión
+2026-12-11T08:05:04.520Z | LOGIN_OK | email=ricardo.bobadilla@bitwatt.mx | ip=127.0.0.1 | inicio de sesión correcto
+2026-12-11T08:05:04.636Z | CAMBIO_CONFIGURACION | email=ricardo.bobadilla@bitwatt.mx | ip=127.0.0.1 | tarifa=1.954; factor=0.428; horario=6-22; umbral=1200/500
+2026-12-11T08:05:04.662Z | LOGIN_OK | email=margaret.rojas@bitwatt.mx | ip=127.0.0.1 | inicio de sesión correcto
+2026-12-11T08:05:24.540Z | LOGIN_FALLIDO | email=' or '1'='1 | ip=127.0.0.1 | intento 1/5; correo no registrado
+2026-12-11T08:05:24.595Z | LOGIN_FALLIDO | email=ricardo.bobadilla@bitwatt.mx | ip=127.0.0.1 | intento 1/5; contraseña incorrecta
+2026-12-11T08:05:24.611Z | LOGIN_FALLIDO | email=ricardo.bobadilla@bitwatt.mx | ip=127.0.0.1 | intento 2/5; contraseña incorrecta
+2026-12-11T08:05:24.630Z | LOGIN_FALLIDO | email=no-existe-1796976324625@bitwatt.mx | ip=127.0.0.1 | intento 1/5; correo no registrado
+2026-12-11T08:05:24.663Z | LOGIN_FALLIDO | email=pentest-1796976324658@bitwatt.mx | ip=127.0.0.1 | intento 1/5; correo no registrado
+2026-12-11T08:05:24.677Z | LOGIN_FALLIDO | email=pentest-1796976324658@bitwatt.mx | ip=127.0.0.1 | intento 2/5; correo no registrado
+2026-12-11T08:05:24.693Z | LOGIN_FALLIDO | email=pentest-1796976324658@bitwatt.mx | ip=127.0.0.1 | intento 3/5; correo no registrado
+2026-12-11T08:05:24.709Z | LOGIN_FALLIDO | email=pentest-1796976324658@bitwatt.mx | ip=127.0.0.1 | intento 4/5; correo no registrado
+2026-12-11T08:05:24.723Z | BLOQUEO_FUERZA_BRUTA | email=pentest-1796976324658@bitwatt.mx | ip=127.0.0.1 | 5 intentos fallidos en menos de 10 min; bloqueo de 15 min (intento 5/5; correo no registrado)
+2026-12-11T08:05:24.734Z | LOGIN_BLOQUEADO | email=pentest-1796976324658@bitwatt.mx | ip=127.0.0.1 | acceso rechazado; bloqueo activo por 900 s más
+2026-12-11T08:07:13.815Z | LOGIN_OK | email=ricardo.bobadilla@bitwatt.mx | ip=127.0.0.1 | inicio de sesión correcto
+2026-12-11T08:07:14.179Z | LOGIN_FALLIDO | email=' or '1'='1 | ip=127.0.0.1 | intento 2/5; correo no registrado
+2026-12-11T08:07:14.250Z | LOGIN_FALLIDO | email=ricardo.bobadilla@bitwatt.mx | ip=127.0.0.1 | intento 1/5; contraseña incorrecta
+2026-12-11T08:07:14.268Z | LOGIN_OK | email=ricardo.bobadilla@bitwatt.mx | ip=127.0.0.1 | inicio de sesión correcto
+2026-12-11T08:07:14.290Z | LOGIN_FALLIDO | email=ricardo.bobadilla@bitwatt.mx | ip=127.0.0.1 | intento 1/5; contraseña incorrecta
+2026-12-11T08:07:14.312Z | LOGIN_FALLIDO | email=no-existe-1796976434302@bitwatt.mx | ip=127.0.0.1 | intento 1/5; correo no registrado
+2026-12-11T08:07:14.334Z | LOGIN_OK | email=ricardo.bobadilla@bitwatt.mx | ip=127.0.0.1 | inicio de sesión correcto
+2026-12-11T08:07:14.372Z | LOGIN_FALLIDO | email=pentest-1796976434365@bitwatt.mx | ip=127.0.0.1 | intento 1/5; correo no registrado
+2026-12-11T08:07:14.389Z | LOGIN_FALLIDO | email=pentest-1796976434365@bitwatt.mx | ip=127.0.0.1 | intento 2/5; correo no registrado
+2026-12-11T08:07:14.410Z | LOGIN_FALLIDO | email=pentest-1796976434365@bitwatt.mx | ip=127.0.0.1 | intento 3/5; correo no registrado
+2026-12-11T08:07:14.424Z | LOGIN_FALLIDO | email=pentest-1796976434365@bitwatt.mx | ip=127.0.0.1 | intento 4/5; correo no registrado
+2026-12-11T08:07:14.438Z | BLOQUEO_FUERZA_BRUTA | email=pentest-1796976434365@bitwatt.mx | ip=127.0.0.1 | 5 intentos fallidos en menos de 10 min; bloqueo de 15 min (intento 5/5; correo no registrado)
+2026-12-11T08:07:14.451Z | LOGIN_BLOQUEADO | email=pentest-1796976434365@bitwatt.mx | ip=127.0.0.1 | acceso rechazado; bloqueo activo por 900 s más
+2026-12-11T08:08:18.155Z | LOGIN_OK | email=ricardo.bobadilla@bitwatt.mx | ip=::1 | inicio de sesión correcto
+2026-12-11T08:08:59.465Z | LOGIN_OK | email=ricardo.bobadilla@bitwatt.mx | ip=::1 | inicio de sesión correcto
+2026-12-11T08:09:25.123Z | LOGIN_FALLIDO | email=ricardo.bobadilla@bitwatt.mx | ip=::1 | intento 1/5; contraseña incorrecta
+2026-12-11T08:09:29.414Z | LOGIN_OK | email=ricardo.bobadilla@bitwatt.mx | ip=::1 | inicio de sesión correcto
+2026-12-11T08:10:21.740Z | REGISTRO | email=prueba.seguridad.1796976599080@bitwatt.mx | ip=::1 | cuenta creada con contraseña mínima de 8 caracteres
+2026-12-11T08:10:38.164Z | LOGIN_OK | email=ricardo.bobadilla@bitwatt.mx | ip=::1 | inicio de sesión correcto
+2026-12-11T08:17:45.802Z | LOGIN_OK | email=ricardo.bobadilla@bitwatt.mx | ip=127.0.0.1 | inicio de sesión correcto
+2026-12-11T08:18:21.391Z | LOGIN_OK | email=ricardo.bobadilla@bitwatt.mx | ip=::1 | inicio de sesión correcto
+2026-12-11T08:20:37.508Z | LOGOUT | email=ricardo.bobadilla@bitwatt.mx | ip=::1 | cierre de sesión
+2026-12-11T08:20:42.497Z | LOGIN_FALLIDO | email=ricardo.bobadilla@bitwatt.mx | ip=::1 | intento 1/5; contraseña incorrecta
+2026-12-11T08:20:43.768Z | LOGIN_FALLIDO | email=ricardo.bobadilla@bitwatt.mx | ip=::1 | intento 2/5; contraseña incorrecta
+2026-12-11T08:20:44.439Z | LOGIN_FALLIDO | email=ricardo.bobadilla@bitwatt.mx | ip=::1 | intento 3/5; contraseña incorrecta
+2026-12-11T08:20:44.924Z | LOGIN_FALLIDO | email=ricardo.bobadilla@bitwatt.mx | ip=::1 | intento 4/5; contraseña incorrecta
+2026-12-11T08:20:45.460Z | BLOQUEO_FUERZA_BRUTA | email=ricardo.bobadilla@bitwatt.mx | ip=::1 | 5 intentos fallidos en menos de 10 min; bloqueo de 15 min (intento 5/5; contraseña incorrecta)
+2026-12-11T08:31:18.754Z | LOGIN_BLOQUEADO | email=ricardo.bobadilla@bitwatt.mx | ip=::1 | acceso rechazado; bloqueo activo por 267 s más
+2026-12-11T08:31:20.665Z | LOGIN_BLOQUEADO | email=ricardo.bobadilla@bitwatt.mx | ip=::1 | acceso rechazado; bloqueo activo por 265 s más
+2026-12-11T08:32:30.131Z | LOGIN_BLOQUEADO | email=ricardo.bobadilla@bitwatt.mx | ip=::1 | acceso rechazado; bloqueo activo por 196 s más
+2026-12-11T08:40:30.552Z | LOGIN_FALLIDO | email=ricardo.bobadilla@bitwatt.mx | ip=::1 | intento 1/5; contraseña incorrecta
+2026-12-11T08:40:31.944Z | LOGIN_FALLIDO | email=ricardo.bobadilla@bitwatt.mx | ip=::1 | intento 2/5; contraseña incorrecta
+2026-12-11T08:55:37.998Z | REGISTRO | email=demo.borrado.1796979333892@bitwatt.mx | ip=127.0.0.1 | cuenta creada con contraseña mínima de 8 caracteres
+2026-12-11T08:55:43.309Z | LOGIN_OK | email=demo.borrado.1796979333892@bitwatt.mx | ip=127.0.0.1 | inicio de sesión correcto
+2026-12-11T08:55:43.352Z | CAMBIO_CONFIGURACION | email=demo.borrado.1796979333892@bitwatt.mx | ip=127.0.0.1 | tarifa=1.954; factor=0.428; horario=6-22; umbral=1200/500
+2026-12-11T08:55:45.158Z | LOGIN_FALLIDO | email=demo.borrado.1796979333892@bitwatt.mx | ip=127.0.0.1 | intento 1/5; cuenta inactivo
+2026-12-11T08:57:00.174Z | REGISTRO | email=demo.borrado.1796979417793@bitwatt.mx | ip=127.0.0.1 | cuenta creada con contraseña mínima de 8 caracteres
+2026-12-11T08:57:06.962Z | LOGIN_OK | email=ricardo.bobadilla@bitwatt.mx | ip=127.0.0.1 | inicio de sesión correcto
+2026-12-11T09:33:31.983Z | LOGIN_FALLIDO | email=' or '1'='1 | ip=127.0.0.1 | intento 1/5; correo no registrado
+2026-12-11T09:33:32.066Z | LOGIN_FALLIDO | email=ricardo.bobadilla@bitwatt.mx | ip=127.0.0.1 | intento 1/5; contraseña incorrecta
+2026-12-11T09:33:32.100Z | LOGIN_OK | email=ricardo.bobadilla@bitwatt.mx | ip=127.0.0.1 | inicio de sesión correcto
+2026-12-11T09:33:32.136Z | LOGIN_FALLIDO | email=ricardo.bobadilla@bitwatt.mx | ip=127.0.0.1 | intento 1/5; contraseña incorrecta
+2026-12-11T09:33:32.171Z | LOGIN_FALLIDO | email=no-existe-1796981612150@bitwatt.mx | ip=127.0.0.1 | intento 1/5; correo no registrado
+2026-12-11T09:33:32.203Z | LOGIN_OK | email=ricardo.bobadilla@bitwatt.mx | ip=127.0.0.1 | inicio de sesión correcto
+2026-12-11T09:33:32.297Z | LOGIN_FALLIDO | email=pentest-1796981612283@bitwatt.mx | ip=127.0.0.1 | intento 1/5; correo no registrado
+2026-12-11T09:33:32.332Z | LOGIN_FALLIDO | email=pentest-1796981612283@bitwatt.mx | ip=127.0.0.1 | intento 2/5; correo no registrado
+2026-12-11T09:33:32.378Z | LOGIN_FALLIDO | email=pentest-1796981612283@bitwatt.mx | ip=127.0.0.1 | intento 3/5; correo no registrado
+2026-12-11T09:33:32.408Z | LOGIN_FALLIDO | email=pentest-1796981612283@bitwatt.mx | ip=127.0.0.1 | intento 4/5; correo no registrado
+2026-12-11T09:33:32.432Z | BLOQUEO_FUERZA_BRUTA | email=pentest-1796981612283@bitwatt.mx | ip=127.0.0.1 | 5 intentos fallidos en menos de 10 min; bloqueo de 15 min (intento 5/5; correo no registrado)
+2026-12-11T09:33:32.456Z | LOGIN_BLOQUEADO | email=pentest-1796981612283@bitwatt.mx | ip=127.0.0.1 | acceso rechazado; bloqueo activo por 900 s más
+2026-12-11T09:40:03.815Z | LOGIN_FALLIDO | email=' or '1'='1 | ip=127.0.0.1 | intento 2/5; correo no registrado
+2026-12-11T09:40:03.895Z | LOGIN_FALLIDO | email=ricardo.bobadilla@bitwatt.mx | ip=127.0.0.1 | intento 1/5; contraseña incorrecta
+2026-12-11T09:40:03.954Z | LOGIN_OK | email=ricardo.bobadilla@bitwatt.mx | ip=127.0.0.1 | inicio de sesión correcto
+2026-12-11T09:40:04.009Z | LOGIN_FALLIDO | email=ricardo.bobadilla@bitwatt.mx | ip=127.0.0.1 | intento 1/5; contraseña incorrecta
+2026-12-11T09:40:04.038Z | LOGIN_FALLIDO | email=no-existe-1796982004023@bitwatt.mx | ip=127.0.0.1 | intento 1/5; correo no registrado
+2026-12-11T09:40:04.074Z | LOGIN_OK | email=ricardo.bobadilla@bitwatt.mx | ip=127.0.0.1 | inicio de sesión correcto
+2026-12-11T09:40:04.193Z | LOGIN_FALLIDO | email=pentest-1796982004161@bitwatt.mx | ip=127.0.0.1 | intento 1/5; correo no registrado
+2026-12-11T09:40:04.241Z | LOGIN_FALLIDO | email=pentest-1796982004161@bitwatt.mx | ip=127.0.0.1 | intento 2/5; correo no registrado
+2026-12-11T09:40:04.277Z | LOGIN_FALLIDO | email=pentest-1796982004161@bitwatt.mx | ip=127.0.0.1 | intento 3/5; correo no registrado
+2026-12-11T09:40:04.304Z | LOGIN_FALLIDO | email=pentest-1796982004161@bitwatt.mx | ip=127.0.0.1 | intento 4/5; correo no registrado
+2026-12-11T09:40:04.331Z | BLOQUEO_FUERZA_BRUTA | email=pentest-1796982004161@bitwatt.mx | ip=127.0.0.1 | 5 intentos fallidos en menos de 10 min; bloqueo de 15 min (intento 5/5; correo no registrado)
+2026-12-11T09:40:04.356Z | LOGIN_BLOQUEADO | email=pentest-1796982004161@bitwatt.mx | ip=127.0.0.1 | acceso rechazado; bloqueo activo por 900 s más

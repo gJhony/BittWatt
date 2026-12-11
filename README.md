@@ -139,8 +139,13 @@ BittWatt/
 │       ├── Prototipo-web/      # Pantallas finales del dashboard
 │       ├── sketch/             # Bocetos iniciales
 │       └── wireframes/         # Wireframes de baja fidelidad
-├── backend/                    # API y servicios Node.js (en construcción)
-│   └── src/
+├── backend/                    # API Node.js + capa de seguridad
+│   ├── src/                    # Rutas, sesiones, hash SHA-256 + sal y bitácora
+│   ├── scripts/                # Semilla de contraseñas demo con DEMO_PASSWORD
+│   ├── tests/                  # pentest.mjs (caja negra) y revision_codigo.mjs (caja blanca)
+│   ├── tools/                  # monitor.mjs (vigilancia y reportes)
+│   ├── logs/                   # auditoria.log generado por el servidor
+│   └── reportes/               # Reportes generados por el monitor
 ├── database/                   # Scripts SQL de bitwatt_db (MySQL 8.0)
 │   └── bitwatt_db_1711.sql     # Esquema vigente
 ├── frontend/                   # Aplicación React + Vite
@@ -150,7 +155,7 @@ BittWatt/
 └── README.md
 ```
 
-> **Nota:** la carpeta `backend/` es un espacio reservado para la API Node.js; por ahora el repositorio contiene la estructura base, el esquema de base de datos y el frontend en React.
+> **Nota:** el backend ya incluye autenticación con token, bloqueo por fuerza bruta, auditoría en MySQL y archivo, límite de 10 KB por petición, monitor de seguridad y scripts de pentest.
 
 <p align="right"><a href="#inicio">⬆ Volver al inicio</a></p>
 
@@ -184,6 +189,57 @@ El esquema relacional en **MySQL 8.0** está en [`database/bitwatt_db_1711.sql`]
 | **Seguridad y auditoría** | `usuarios` · `roles` · `usuario_roles` · `auditoria_logs` |
 
 </details>
+
+<p align="right"><a href="#inicio">⬆ Volver al inicio</a></p>
+
+---
+
+<a id="seguridad-api"></a>
+
+## 🔐 Seguridad de la API
+
+La API implementa el flujo de seguridad del proyecto integrador:
+
+| Control | Implementación |
+| :--- | :--- |
+| **Contraseñas** | Hash **SHA-256 + sal aleatoria por usuario** en `usuarios.password_hash` (formato `sha256$sal$hash`). Nunca se guarda la contraseña real. |
+| **Sesión** | El servidor entrega un **token** al iniciar sesión. Las rutas internas (`/api/me`, `/api/overview`, `/api/alerts`, `/api/history`, `/api/settings`) lo exigen; sin token responden `401`. |
+| **Roles y estado** | Se leen `roles`, `usuario_roles` y `usuarios.estado`. Cambiar tarifas/umbrales requiere rol **Administrador**. |
+| **Borrado seguro** | Desactivar (`estado = 'inactivo'`) o borrar un usuario invalida sus sesiones abiertas de inmediato. Al borrar, `usuario_roles` se elimina en cascada y `auditoria_logs` conserva el historial con `id_usuario = NULL`. |
+| **Fuerza bruta** | Tras **5 intentos fallidos en menos de 10 minutos** se bloquea la cuenta **15 minutos**, incluso con la contraseña correcta. Cada error indica cuántos intentos quedan. |
+| **Mensajes genéricos** | El login responde “Correo o contraseña incorrectos” exista o no la cuenta, para no revelar qué correos están registrados. |
+| **Bitácora** | Cada evento se guarda en `auditoria_logs` (usuario, acción, IP, fecha/hora) y en `backend/logs/auditoria.log`. |
+| **Límite de petición** | `express.json({ limit: '10kb' })`; una petición mayor responde `413`. |
+| **Salud** | `GET /api/salud` es público y devuelve tiempo encendido y cuentas bloqueadas. |
+| **Secretos** | Las credenciales de MySQL y `DEMO_PASSWORD` viven en `backend/.env`; no hay contraseñas escritas en el código. |
+
+### Endpoints de autenticación
+
+| Método | Ruta | Descripción |
+| :--- | :--- | :--- |
+| `POST` | `/api/login` | Inicia sesión con correo y contraseña; devuelve `token`. |
+| `POST` | `/api/register` | Crea una cuenta con contraseña de mínimo 8 caracteres. |
+| `POST` | `/api/logout` | Cierra la sesión e invalida el token. |
+| `GET` | `/api/sesion` | Valida el token y devuelve el usuario de la sesión. |
+| `GET` | `/api/salud` | Estado del servidor, uptime y cuentas bloqueadas. |
+
+### Comandos de seguridad
+
+```bash
+cd backend
+
+npm run seed              # Aplica DEMO_PASSWORD con SHA-256 + sal a los usuarios demo
+npm start                 # API en http://localhost:4000/api
+
+npm run pentest           # Caja negra: SQLi, enumeración, datos mal formados, 50 KB y fuerza bruta
+npm run revision          # Caja blanca: HTML sin escapar, código dinámico, SQL concatenado y secretos
+
+npm run monitor           # Revisa /api/salud y la bitácora una vez
+npm run monitor:watch     # Vigilancia continua cada 30 segundos (--vigilar 30)
+npm run monitor:reporte   # Genera un reporte en backend/reportes/
+```
+
+📄 **Análisis de riesgos:** consulta [`docs/analisis-riesgos.md`](./docs/analisis-riesgos.md) para la tabla Riesgo = Probabilidad × Impacto, su evidencia en el código y los riesgos residuales.
 
 <p align="right"><a href="#inicio">⬆ Volver al inicio</a></p>
 
@@ -299,17 +355,30 @@ El proyecto se plantea de forma progresiva —iniciando con el prototipo de inte
 
    > La documentación de formulación también contempla PostgreSQL en su propuesta inicial; el esquema versionado está preparado para MySQL 8.0.
 
-3. **Configurar y levantar el frontend:**
+3. **Configurar y levantar el backend:**
+
+   ```bash
+   cd backend
+   copy .env.example .env
+   npm install
+   npm run seed
+   npm start
+   ```
+
+   Ajusta `DB_HOST`, `DB_PORT`, `DB_USER`, `DB_PASSWORD`, `DB_NAME` y `DEMO_PASSWORD` en `backend/.env`. El servidor queda en `http://localhost:4000/api`.
+
+4. **Configurar y levantar el frontend:**
 
    ```bash
    cd frontend
+   copy .env.example .env
    npm install
    npm run dev
    ```
 
-   Configura las credenciales de base de datos, el broker **MQTT** y los puertos en las variables de entorno del backend (`backend/`) y del frontend (`frontend/`).
+   El frontend usa `VITE_API_URL=http://localhost:4000/api`. Entra con el correo de `DEMO_EMAIL` y la contraseña de `DEMO_PASSWORD`.
 
-4. **Hardware e integración IoT (fase física / piloto):**
+5. **Hardware e integración IoT (fase física / piloto):**
 
    Calibra los sensores **SCT-013** y el nodo **ESP32** sobre red Wi-Fi local y valida la telemetría por MQTT en un circuito controlado antes de ampliar a más zonas.
 
